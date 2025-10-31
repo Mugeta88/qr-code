@@ -1,0 +1,15 @@
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
+
+.content {
+    border: 5px solid transparent;
+}
+
+p {
+    font-size: 15px;
+}
+
+img {
+    height: 499px;
+    width: 320px;
+}
